@@ -205,7 +205,8 @@ terminal, folder sync, making backups, Images+ (HEIC, RAW, PSD, JPEG XL) and sav
 <details>
 <summary><b>Is it free to use at work?</b></summary>
 
-Yes. Core is free for good, at home and at work. Pro and Business licenses add the Pro features.
+Yes. Core is free for good, at home and at work, on any number of computers. A company that wants the Pro
+features for its people buys Business: one seat per computer, seat codes, and invoices with the company's details.
 
 </details>
 
