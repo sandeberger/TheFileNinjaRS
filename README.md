@@ -131,6 +131,8 @@ Inside the app, agents in the built-in terminal get the same guarantees through 
 
 > **Coming in the next release.** Not in the version you can download today.
 
+<p align="center"><img src=".github/assets/agents-dark.webp" alt="Agents in the folder tree, with 6 of them running. The list shows 31 agents with their status (one working, five idle, the rest asleep), how long ago each last did something, and tags. The preview shows the working agent's screen."></p>
+
 Coding agents work in folders, and a file manager is where you already are when you look at folders. TheFile.Ninja
 runs your agent CLIs in sessions of their own, so they keep running when you close the app, and shows them as
 rows you can sort, tag and open like files.
