@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and help
+    url: https://github.com/sandeberger/TheFileNinjaRS/discussions
+    about: Ask and answer in Discussions
+  - name: Discord
+    url: https://discord.gg/C9c5fmp9eH
+    about: The quickest answers, and the people who build it
+  - name: Licenses and purchases
+    url: https://thefile.ninja/account
+    about: Your licenses, machines and invoices
